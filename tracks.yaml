@@ -1,3 +1,4 @@
+release_repo_url: https://github.com/747309172a-cpu/elite_common_interface-release.git
 tracks:
   humble:
     actions:
